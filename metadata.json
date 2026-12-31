@@ -1,0 +1,6 @@
+{
+  "name": "AeroTrainer — 3D Quadcopter Simulator",
+  "description": "A lightweight, mobile-first 3D quadcopter flight simulator built with Three.js primitive shapes, dual third-person and gimbal FPV cameras, responsive touch joysticks, haptic feedback, customizable HUD toggles, and interactive free-flight physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
